@@ -61,3 +61,14 @@ class ModelSwitch:
 
 NODE_CLASS_MAPPINGS["NG8H3ModelSwitch"] = ModelSwitch
 NODE_DISPLAY_NAME_MAPPINGS["NG8H3ModelSwitch"] = "NG8 H3 Preview Model Switch"
+
+from .music import NODE_CLASS_MAPPINGS as MUSIC_NODES
+NODE_CLASS_MAPPINGS.update(MUSIC_NODES)
+NODE_DISPLAY_NAME_MAPPINGS.update({
+    "NG8H3MusicControl": "NG8 H3 Music Control",
+    "NG8H3MusicAudio": "NG8 H3 Music Audio Routing",
+    "NG8H3MusicSample": "NG8 H3 Music Sampling",
+    "NG8H3MusicOff": "NG8 H3 Music Off",
+    "NG8H3MusicGate": "NG8 H3 Music Switch",
+})
+WEB_DIRECTORY = "./web"

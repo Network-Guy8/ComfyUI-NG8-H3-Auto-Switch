@@ -1,7 +1,7 @@
 [project]
 name = "ng8-h3-auto-switch"
-version = "1.0.0"
-description = "Automatically switch MiniMax H3 between text-to-video and reference-to-video in ComfyUI."
+version = "1.1.0"
+description = "Automatically switch MiniMax H3 between text-to-video and reference-to-video in ComfyUI, with optional music routing and prompt duration detection."
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
 dependencies = []
