@@ -1,7 +1,7 @@
 {
   "id": "669718e9-0bdb-4c03-b11f-a53e692ab5be",
   "revision": 0,
-  "last_node_id": 6453,
+  "last_node_id": 6454,
   "last_link_id": 16303,
   "nodes": [
     {
@@ -1317,20 +1317,20 @@
       "type": "Fast Groups Bypasser (rgthree)",
       "pos": [
         760,
-        317.02936165488256
+        317
       ],
       "size": [
-        443.49600626124936,
+        310,
         122
       ],
       "flags": {},
       "order": 8,
       "mode": 0,
       "properties": {
-        "matchColors": "Blue, brown",
-        "matchTitle": "",
+        "matchColors": "",
+        "matchTitle": "^(RTX Upscaling\\.?|Prompt Enhancer)$",
         "showNav": true,
-        "showAllGraphs": true,
+        "showAllGraphs": false,
         "sort": "position",
         "customSortAlphabet": "",
         "toggleRestriction": "default"
@@ -1342,7 +1342,8 @@
           "type": "*",
           "links": []
         }
-      ]
+      ],
+      "title": "RTX and Prompt Enhancer"
     },
     {
       "id": 6436,
@@ -2421,7 +2422,7 @@
       ],
       "size": [
         625,
-        255
+        315
       ],
       "flags": {},
       "order": 90,
@@ -2431,8 +2432,43 @@
       "properties": {},
       "title": "NG8 H3 Auto Switch Music",
       "widgets_values": [
-        "## NG8 H3 Auto Switch Music\n[GitHub repository](https://github.com/Network-Guy8/ComfyUI-NG8-H3-Auto-Switch)  |  [Setup and dependencies](https://github.com/Network-Guy8/ComfyUI-NG8-H3-Auto-Switch#music-workflow)\n\nSelect your OpenWebUI model and H3 weights. Clear references for T2V or add a reference for R2V. Enable Music in Fast Groups and select a track. Start with Duration: 12 seconds."
+        "## NG8 H3 Auto Switch Music\n\n[GitHub Repository](https://github.com/Network-Guy8/ComfyUI-NG8-H3-Auto-Switch)\n\n[Installation Instructions](https://github.com/Network-Guy8/ComfyUI-NG8-H3-Auto-Switch#music-workflow)\n\n[Unified Open WebUI Skill](https://github.com/Network-Guy8/ComfyUI-NG8-H3-Auto-Switch/blob/main/skills/ng8-minimax-h3-unified/SKILL.md)\n\nSelect your local models and Open WebUI configuration.\n\nUse MUSIC ON / OFF to enable soundtrack guidance."
       ]
+    },
+    {
+      "id": 6454,
+      "type": "Fast Groups Bypasser (rgthree)",
+      "pos": [
+        1090,
+        317
+      ],
+      "size": [
+        235,
+        105
+      ],
+      "flags": {},
+      "order": 99,
+      "mode": 0,
+      "properties": {
+        "matchColors": "",
+        "matchTitle": "^Music$",
+        "showNav": true,
+        "showAllGraphs": false,
+        "sort": "position",
+        "customSortAlphabet": "",
+        "toggleRestriction": "default"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "OPT_CONNECTION",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "MUSIC ON / OFF",
+      "color": "#204039",
+      "bgcolor": "#172c2b"
     }
   ],
   "links": [
