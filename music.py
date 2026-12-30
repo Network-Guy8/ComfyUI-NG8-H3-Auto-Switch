@@ -63,10 +63,14 @@ class Music:
         if start>=wave.shape[-1]: raise ValueError('Start offset exceeds track length. Lower start_seconds.')
         wave=wave[...,start:]
         if explicit and round(seconds*sr)>wave.shape[-1]:
-            raise ValueError(f'Need {seconds:g}s, only {wave.shape[-1]/sr:.3f}s remain. Lower the offset or shorten the prompt.')
+            available = wave.shape[-1] / sr
+            if seconds - available <= 0.5:
+                print(f'[NG8 Audio] Auto-trim: {seconds:.3f}s -> {available:.3f}s')
+                seconds = available
+            else:
+                raise ValueError(f'Need {seconds:g}s, only {available:.3f}s remain. Lower the offset or shorten the prompt.')
         size=wave.shape[-1] if use_full_track and not explicit else min(wave.shape[-1],round(seconds*sr))
         if size<=0: raise ValueError('Choose a non-empty audio segment.')
-        if mode=='Audio CFG' and size/sr>120: raise ValueError('Audio CFG supports up to 120 seconds. Shorten your selection.')
         print(f'[NG8 H3 Music] {mode} | {start/sr:.3f} to {(start+size)/sr:.3f} seconds')
         return mode,dict(audio,waveform=wave[...,:size].contiguous()),size/sr
 
